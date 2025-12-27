@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Prediction Result</title></head>
+<body>
+  <h1>Top Predictions</h1>
+  <ul>
+    {% for label, desc, prob in results %}
+      <li>{{ desc }} — {{ '%.2f'|format(prob*100) }}%</li>
+    {% endfor %}
+  </ul>
+  <a href="/">Try another image</a>
+</body>
+</html>
